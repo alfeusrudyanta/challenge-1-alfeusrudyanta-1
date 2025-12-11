@@ -3,7 +3,165 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Personal Webpage</title>
   </head>
-  <body></body>
+  <body>
+    <main>
+      <article>
+        <!-- Header Section -->
+        <header>
+          <h1>Alfeus Rudyanta</h1>
+          <p>Hello, nice to meet you!</p>
+        </header>
+
+        <!-- Image & Links -->
+        <section>
+          <img src="./Photo-Alfeus.jpeg" alt="Photo of Alfeus" />
+          <a target="_blank" href="https://www.linkedin.com/in/alfeus-rudyanta/"
+            >My linkedin profile</a
+          >
+        </section>
+
+        <br />
+
+        <!-- List -->
+        <section>
+          <div>
+            <h2>My top 3 favorite things</h2>
+
+            <ol>
+              <li>Book</li>
+              <li>Game</li>
+              <li>Food</li>
+            </ol>
+          </div>
+
+          <div>
+            <h2>My hobbies</h2>
+
+            <ul>
+              <li>Reading</li>
+              <li>Gaming</li>
+              <li>Travelling</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+
+      <br />
+
+      <aside>
+        <p>Fun fact: I love coding!</p>
+      </aside>
+
+      <!-- Media Section -->
+      <section>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/09K79_bD6w0?si=9gTHijvXbTDwSHql"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+
+        <br />
+
+        <audio controls>
+          <source src="./A-Promise.mp3" type="audio/mp4" />
+        </audio>
+      </section>
+
+      <br />
+
+      <!-- Table -->
+      <section>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Hobby</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Reading</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Gaming</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Travelling</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Count: 3</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <br />
+
+      <!-- Form -->
+      <form>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" name="name" id="name" />
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" />
+        </div>
+
+        <div>
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" />
+        </div>
+
+        <div>
+          <p>Gender</p>
+
+          <div>
+            <input type="radio" name="gender" id="male" value="male" />
+            <label for="male">Male</label>
+          </div>
+
+          <div>
+            <input type="radio" name="gender" id="female" value="female" />
+            <label for="female">Female</label>
+          </div>
+        </div>
+
+        <div>
+          <input type="checkbox" name="terms" id="terms" />
+          <label for="terms">
+            I have understood and agreed with all the terms and agreements
+          </label>
+        </div>
+
+        <div>
+          <label for="city">Where do you live?</label>
+          <select name="city" id="city">
+            <option value="jakarta">Jakarta</option>
+            <option value="bandung">Bandung</option>
+            <option value="semarang">Semarang</option>
+          </select>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>@2025 Alfeus Rudyanta</p>
+    </footer>
+  </body>
 </html>
